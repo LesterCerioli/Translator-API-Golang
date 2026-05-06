@@ -3,7 +3,7 @@ module translator-api
 go 1.24.5
 
 require (
-	github.com/gofiber/fiber/v2 v2.52.9
+	github.com/gofiber/fiber/v2 v2.52.13
 	golang.org/x/net v0.17.0
 )
 
